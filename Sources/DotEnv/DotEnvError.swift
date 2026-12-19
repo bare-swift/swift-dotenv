@@ -2,6 +2,9 @@
 // Copyright (c) 2026 The bare-swift Project Authors.
 
 /// Errors thrown by ``DotEnv/parse(_:baseEnvironment:)``.
+///
+/// This enum is not frozen: a later minor release may add cases. Include a
+/// `default:` case when you `switch` over it.
 public enum DotEnvError: Error, Equatable, Sendable {
     /// A non-blank, non-comment line that does not contain `=`.
     case missingEquals(line: Int)
